@@ -100,6 +100,8 @@ mod platform {
             "curl.exe",
             &[
                 "-q",
+                // The VPN guard detects IPv4 adapters.
+                "--ipv4",
                 "--fail",
                 "--silent",
                 "--max-time",

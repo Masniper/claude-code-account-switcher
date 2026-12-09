@@ -32,7 +32,7 @@ Closing the window keeps the menu bar item running. From it you can launch an ac
 
 ### Sync the Windows time zone with the VPN
 
-1. Connect the VPN and open **VPN guard → Sync with VPN**. On click, Claude Accounts queries IPWhois and shows the approximate city, country, and time zone of the public IP that reached the lookup service.
+1. Connect the VPN and open **VPN guard → Sync with VPN**. On click, Claude Accounts queries IPWhois over IPv4 and shows the approximate city, country, and time zone of the public IP that reached the lookup service.
 2. Check the result and click **Apply to Windows** to change the system time zone. With split tunneling, the lookup can use a different exit than Claude.
 3. Use **Restore previous time zone** to undo the change, even after restarting the manager or disconnecting the VPN.
 
